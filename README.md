@@ -19,7 +19,10 @@ Desarrollé dos vistas interactivas para analizar la no renovación de membresí
 El dashboard muestra la proporción de ciclos de membresía que no se renovaron al día 30. Las tarjetas presentan el porcentaje junto con el total de ciclos y el número de no renovaciones, de modo que el usuario puede interpretar el indicador con su volumen de referencia.
 El gráfico de columnas permite comparar los porcentajes favorable y desfavorable por franja habitual. Los filtros por mes y franja permiten acotar el análisis al segmento de interés.
 
-## Detalle de entrenadores | Valoraciones de los socios
+## Detalle de entrenadores
+<p align="center">
+  <img src="assets/E2.png" width="100%">
+</p>
 
 El dashboard permite identificar en qué aspectos de la atención se concentra la proporción de valoraciones desfavorables. El gráfico de barras compara trato, orientación y seguimiento por entrenador. Las tarjetas muestran el número de encuestas válidas, el total de valoraciones válidas y las valoraciones desfavorables.
 Los filtros por mes, entrenador y aspecto permiten revisar el porcentaje junto con el número de valoraciones que lo sustenta. Por ejemplo, el tablero permite aislar las valoraciones de orientación de un entrenador durante un mes específico.
