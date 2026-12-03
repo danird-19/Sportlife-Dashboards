@@ -6,12 +6,12 @@ Para responderlas, estructuré el informe en dos vistas.
 - El **Detalle de entrenadores** permite revisar las valoraciones desfavorables por mes, entrenador y aspecto evaluado: trato, orientación y seguimiento.
 El propósito fue facilitar la priorización de revisiones operativas. Cada vista muestra el porcentaje junto con el volumen de ciclos o valoraciones que lo sustenta, para que el equipo pueda interpretar el indicador antes de decidir qué segmento revisar.
 
-# Dashboards de análisis
+## Dashboards de análisis
 
 Desarrollé dos vistas interactivas para analizar la no renovación de membresías y las valoraciones de los socios sobre la atención de los entrenadores.
 
 ## Resumen ejecutivo | 
-[Dashboard de no renovación de membresías de Sportlife](assets/E1.png)
+assets/E1.png
 
 
 El dashboard muestra la proporción de ciclos de membresía que no se renovaron al día 30. Las tarjetas presentan el porcentaje junto con el total de ciclos y el número de no renovaciones, de modo que el usuario puede interpretar el indicador con su volumen de referencia.
