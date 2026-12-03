@@ -4,6 +4,7 @@ Desarrollé este informe para Sportlife Plaza Norte con el objetivo de dar segui
 Para responderlas, estructuré el informe en dos vistas. 
 - El **Resumen ejecutivo** permite monitorear la no renovación, comparar franjas horarias y revisar la evolución mensual.
 - El **Detalle de entrenadores** permite revisar las valoraciones desfavorables por mes, entrenador y aspecto evaluado: trato, orientación y seguimiento.
+
 El propósito fue facilitar la priorización de revisiones operativas. Cada vista muestra el porcentaje junto con el volumen de ciclos o valoraciones que lo sustenta, para que el equipo pueda interpretar el indicador antes de decidir qué segmento revisar.
 
 ## Dashboards de análisis
@@ -12,7 +13,7 @@ Desarrollé dos vistas interactivas para analizar la no renovación de membresí
 
 ## Resumen ejecutivo
 <p align="center">
-  <img src="E1.png" width="100%">
+  <img src="assets/E1.png" width="100%">
 </p>
 
 El dashboard muestra la proporción de ciclos de membresía que no se renovaron al día 30. Las tarjetas presentan el porcentaje junto con el total de ciclos y el número de no renovaciones, de modo que el usuario puede interpretar el indicador con su volumen de referencia.
