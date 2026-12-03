@@ -10,9 +10,10 @@ El propósito fue facilitar la priorización de revisiones operativas. Cada vist
 
 Desarrollé dos vistas interactivas para analizar la no renovación de membresías y las valoraciones de los socios sobre la atención de los entrenadores.
 
-## Resumen ejecutivo | 
-assets/E1.png
-
+## Resumen ejecutivo
+<p align="center">
+  <img src="E1.png" width="100%">
+</p>
 
 El dashboard muestra la proporción de ciclos de membresía que no se renovaron al día 30. Las tarjetas presentan el porcentaje junto con el total de ciclos y el número de no renovaciones, de modo que el usuario puede interpretar el indicador con su volumen de referencia.
 El gráfico de columnas permite comparar los porcentajes favorable y desfavorable por franja habitual. Los filtros por mes y franja permiten acotar el análisis al segmento de interés.
